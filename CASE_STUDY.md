@@ -259,3 +259,15 @@ This is the strongest brief so far, because it turns the homepage into an honest
 ### 2026-12-08 · Tree dates show the day
 
 **What happened.** Journey tree cards (and the noscript list) now show full dates like `8 Dec 2026` instead of month-year only, matching note pages.
+
+### 2026-12-08 · Article covers at the top
+
+**What happened.** Note pages now show the entry cover under the title when one exists (`entry.cover`). Removed the duplicate book image from the Steal Like an Artist body so it only appears once as the cover.
+
+### 2026-12-08 · LinkedIn draft: From social dancing to startups
+
+**What happened.** Drafted short and medium LinkedIn captions for the Startup Network origin article in `drafts/linkedin-from-social-dancing-to-startups.md`. Iterations: dancing-first → startup-problem-first → marketing refine (scene open, flowing lines) → curiosity open ("I stole the idea for a startup community from Latin dancing") so startup readers want the dancing↔startups link. Post later when he asks.
+
+### 2026-12-08 · Marketing refine: LinkedIn caption
+
+**What happened.** Marketing pass tightened the LinkedIn captions for the same article. Kept the startup-networking problem first, folded telegraph stacks into flowing sentences, removed a "Most X…" open, and added community share lines in the draft file. Ready to post when he asks.

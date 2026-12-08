@@ -7,8 +7,6 @@ cover: /images/steal-like-an-artist.png
 
 I first read [*Steal Like an Artist*](https://austinkleon.com/steal/) about ten years ago, when I started reading books. It was basically the second book I ever read. I was 20. I'd been a photographer for about a year, and if I remember correctly I was just starting to learn graphic design.
 
-![Steal Like an Artist by Austin Kleon](/images/steal-like-an-artist.png)
-
 I don't remember a lot from that first time. Just that I really liked it and enjoyed it. That's why I decided to read it again. Other than that, I don't quite remember anything.
 
 I'm 30 now. I'm more experienced. Things have changed with AI. I've changed. So I read it again. The highlights below are from the second time.
