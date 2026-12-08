@@ -243,3 +243,19 @@ This is the strongest brief so far, because it turns the homepage into an honest
 ### 2026-11-19 · LinkedIn draft: Steal Like an Artist + what the blog is
 
 **What happened.** Separate ask: drafted a LinkedIn intro for *Rereading Steal Like an Artist* in `drafts/linkedin-rereading-steal-like-an-artist.md`. Opens with why the personal site exists, then a few second-read highlights. Post later when he asks.
+
+### 2026-12-08 · Publish From social dancing to startups
+
+**What happened.** Published the Startup Network origin story as a live note on a new **Startup Network** branch (`interest`). Entry: `src/content/entries/from-social-dancing-to-startups.md`. Links to [startupnetwork.space](https://startupnetwork.space). Three Intro Meetup Athens community photos chosen by Pavlos (`startup-network-meetup.jpg` cover, plus room and friends shots in the body). Closes the 2026-11-16 subject that had been in brief/interview.
+
+### 2026-12-08 · Nav: Growth → Journey
+
+**What happened.** Renamed the home nav label from Growth to Journey.
+
+### 2026-12-08 · Contact page
+
+**What happened.** Added `/contact` with email (`pavlos@beegger.com`) plus LinkedIn, Instagram, and Beegger. Contact link added to the site header nav after About.
+
+### 2026-12-08 · Tree dates show the day
+
+**What happened.** Journey tree cards (and the noscript list) now show full dates like `8 Dec 2026` instead of month-year only, matching note pages.

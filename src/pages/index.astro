@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { loadTimeline } from '../lib/timeline';
-import { CATEGORIES, ROOTS, iso, monthYear } from '../lib/site';
+import { CATEGORIES, ROOTS, fullDate, iso } from '../lib/site';
 
 const { branches, entries } = await loadTimeline();
 const empty = entries.length === 0;
@@ -36,7 +36,7 @@ const data = {
 };
 ---
 
-<Base nav="growth">
+<Base nav="journey">
   <section class="intro">
     <h1>Hi! 👋 I am Pavlos, <span>and this is my journey</span></h1>
     <p class="lead">As a creative person, I can't stop trying new things. I created this blog to share everything in one place!</p>
@@ -81,7 +81,7 @@ const data = {
                     <Tag class:list={['fi', { dead: b.ended }]} href={e.hasBody ? `/notes/${e.slug}` : undefined}>
                       <i style={`background:${b.color}`}></i>
                       {e.cover && <img class="cover" src={e.cover} alt="" loading="lazy" />}
-                      <span class="d">{monthYear(e.date)} · {b.name}</span>
+                      <span class="d">{fullDate(e.date)} · {b.name}</span>
                       <span class="t">{e.title}</span>
                       {e.also.length > 0 && (
                         <span class="also">
@@ -220,7 +220,7 @@ const data = {
   const DATA = JSON.parse(el.textContent);
   const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   const yearOf = (s) => { const [y, m, d] = s.split('-').map(Number); return y + (m - 1) / 12 + (d - 1) / 365; };
-  const fmt = (s) => { const [y, m] = s.split('-'); return `${MON[+m - 1]} ${y}`; };
+  const fmt = (s) => { const [y, m, d] = s.split('-'); return `${+d} ${MON[+m - 1]} ${y}`; };
   const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const today = new Date();
   const NOW = today.getFullYear() + today.getMonth() / 12 + (today.getDate() - 1) / 365;

@@ -6,7 +6,7 @@ import { LINKS, SITE } from '../lib/site';
 interface Props {
   title?: string;
   description?: string;
-  nav?: 'growth' | 'about' | null;
+  nav?: 'journey' | 'about' | 'contact' | null;
 }
 
 const { title = SITE.title, description = SITE.description, nav = null } = Astro.props;
@@ -31,8 +31,9 @@ const { title = SITE.title, description = SITE.description, nav = null } = Astro
     <header class="site-header">
       <a href="/"><b>{SITE.name}</b></a>
       <nav>
-        <a href="/" class:list={{ on: nav === 'growth' }}>Growth</a>
+        <a href="/" class:list={{ on: nav === 'journey' }}>Journey</a>
         <a href="/about" class:list={{ on: nav === 'about' }}>About</a>
+        <a href="/contact" class:list={{ on: nav === 'contact' }}>Contact</a>
       </nav>
     </header>
     <slot />
